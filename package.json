@@ -8,11 +8,20 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "api": "json-server --watch src/data/cats.json --port 3002"
+    "api": "json-server --watch src/data/cats.json --port 3002",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-vm-modules node_modules/jest/bin/jest.js --config=jest.config.cjs"
   },
   "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/plugin-proposal-private-methods": "^7.18.6",
+    "@babel/plugin-transform-class-properties": "^7.29.7",
+    "@babel/plugin-transform-private-methods": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
     "@tailwindcss/vite": "^4.1.11",
+    "babel-jest": "^30.4.1",
     "daisyui": "^5.0.46",
+    "jest": "^30.4.2",
     "tailwindcss": "^4.1.11"
   },
   "dependencies": {
@@ -23,4 +32,3 @@
     "vue": "^3.5.17"
   }
 }
-
