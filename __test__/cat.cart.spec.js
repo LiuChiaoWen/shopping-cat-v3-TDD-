@@ -12,16 +12,16 @@
 // cart.test.js
 //const Cart = require("./src/Cart")   // CommonJS
 // 或
-import { Cart, CartItem } from "../lib/cart.js"  // ESM
-import { Product } from "../lib/product.js"  // ESM
+import { Cart, CartItem } from "../lib/cart"  // ESM
+import { Product } from "../lib/product"  // ESM
 
 describe("購物車", () => {
   let cart, productA, productB
 
   beforeEach(() => {
     cart = new Cart()
-    productA = new Product("A", 10)
-    productB = new Product("B", 20)
+    productA = new Product({product: "A", price:10})
+    productB = new Product({product: "B", price:20})
   })
 
   describe("新增購物車", () => {
